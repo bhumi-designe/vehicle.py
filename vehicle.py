@@ -1,4 +1,5 @@
 v = input("Vehicle type: ")
+N =int(input("Vehicle number"))
 h = int(input("Hours: "))
 
 if v == "Two":
@@ -9,5 +10,6 @@ else:
     fee = h * 100
 
 print("Vehicle:", v)
+print("Vehicle NUmber:", N)
 print("Hours:", h)
 print("Parking Fee:", fee)
